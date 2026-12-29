@@ -1,63 +1,53 @@
-# 斯莱来纺络了
+# Sly Player · 可操作斯莱
 
-[下载 Sly Player 1.0.0](https://github.com/questionssymbolmanyx/SlyPlayer/releases/download/v1.0.0/SlyPlayer-1.0.0.zip) · [安装说明](#怎么装) · [出招表](docs/guide.txt)
+[下载安装包 v1.0.0](https://github.com/questionssymbolmanyx/SlyPlayer/releases/download/v1.0.0/SlyPlayer-1.0.0.zip) · [安装说明](#安装) · [完整出招表](docs/guide.txt)
 
-起因是看到了[小骑士的模组](https://github.com/MCXGK3/KnightInSilkSong)。小骑士都能来《丝之歌》了，那能不能把斯莱也弄过来？
+Sly Player 是《空洞骑士：丝之歌》的角色模组，基于 [KnightInSilkSong](https://github.com/MCXGK3/KnightInSilkSong)。安装后可以在大黄蜂、小骑士和斯莱之间切换。
 
-打神居的时候，斯莱前两刀都躲过去了。心想，这下总够远了吧？然后就看着一整只斯莱连人带刀转到脸上。
+斯莱的动作参考了《空洞骑士》神居的那场战斗。地面三连斩的前两刀是前踏和回扫，到了第三刀，斯莱会连人带刀一起转起来。趁他还在空中旋转，按 **S＋I** 就能接下坠横扫，整套连招不耗蓝。
 
-现在轮到你转了。
+按 **F7** 可以切换到狂暴状态。按住 **J**，配合方向键飞行。斯莱可以从墙面、地面和天花板上蹬出，接近敌人时会自动减速并使出电锯斩。再按一次 F7 回到常态。
 
-## 进游戏先试这两招
+## 安装
 
-**找个天花板高点的地方，连点三下 J。** 第三刀会自己起跳。想往下砸，就趁还在转的时候按一下 **S＋I**，落地再扫一刀。这套空蓝也能打。
+适用于 Windows 版《空洞骑士：丝之歌》。已经能按 **F5** 切换到小骑士的玩家，从第 2 步开始即可。
 
-这里有个小插曲。最早第三刀转完再点 J 就能下砸，结果实战时，明明只是想在空中补一刀，一按就栽下去了。后来干脆把下砸单独交给了 S＋I。现在转完想飘到哪儿落地，自己按左右就行。
+1. 安装 [KnightInSilkSong 0.6.7](https://thunderstore.io/c/hollow-knight-silksong/p/shownyoung/KnightInSilksong/v/0.6.7/) 和它的[三个前置模组](https://thunderstore.io/c/hollow-knight-silksong/p/shownyoung/KnightInSilksong/v/0.6.7/required)（BepInExPack Silksong、I18N、SilksongPrepatcher）。进入存档，按 F5 确认小骑士能正常使用。
+2. 退出游戏，从 [Releases](https://github.com/questionssymbolmanyx/SlyPlayer/releases/tag/v1.0.0) 下载 **`SlyPlayer-1.0.0.zip`** 并解压。`Source code` 是源码，不含编译好的插件。
+3. 将解压得到的 `BepInEx` 文件夹合并到小骑士所在的目录，保留已有插件。
+   - **手动安装**　在 Steam 中右键游戏，选择「管理 → 浏览本地文件」。将 `BepInEx` 放在 `Hollow Knight Silksong.exe` 旁边。
+   - **r2modman**　选择已安装小骑士的配置，依次打开 Settings → All → Browse profile folder，将 `BepInEx` 放入该目录。之后从同一配置启动游戏。
+4. 进入存档，等角色站稳，松开攻击键，按 **F6** 切换到斯莱。再按 F6 切回小骑士，按 F5 切回大黄蜂。
 
-**再按 F7，按住 J 往墙上飞。** 贴住右墙，给个左下试试。斯莱会蹬出去，飞到敌人跟前自己刹车、开转。这就是神居二阶段的那只电锯。玩够了再按一次 F7 切回常态。
+如果 F5 正常、F6 没有反应，请检查插件路径是否为 `BepInEx/plugins/SlyPlayer/SlyPlayer.dll`。解压时容易多套一层 `BepInEx` 或压缩包同名文件夹。包内的 Python 脚本仅用于调整设置和分析日志，游玩时无需安装 Python。
 
-## 怎么装
+## 常用操作
 
-Windows 版。**如果你按 F5 已经能切出小骑士，直接从第 2 步开始。**
+下表用 J 表示攻击键，W、S 分别表示上、下。改过键位时按游戏内的绑定操作。I 对应键盘上的字母 I。剑技等能力需要先在游戏中解锁。
 
-1. 先装小骑士。我这边用的是 [KnightInSilkSong 0.6.7](https://thunderstore.io/c/hollow-knight-silksong/p/shownyoung/KnightInSilksong/v/0.6.7/)，记得把它的[三个前置](https://thunderstore.io/c/hollow-knight-silksong/p/shownyoung/KnightInSilksong/v/0.6.7/required)一起装上（BepInExPack Silksong、I18N、SilksongPrepatcher）。进存档试一下 F5，能在大黄蜂和小骑士之间切换就行。
-2. 退出游戏，到 [Releases](https://github.com/questionssymbolmanyx/SlyPlayer/releases/tag/v1.0.0) 下载 **`SlyPlayer-1.0.0.zip`**。GitHub 附带的两份 `Source code` 是源码，里面没有编译好的插件。
-3. 解压后，把包里的 `BepInEx` 文件夹合并到你装小骑士的地方。手动安装和模组管理器的目录不一样，见下表。
-4. 进存档，等角色站稳，松开攻击键，按 **F6**。手里多了一把比自己大好几倍的骨钉，就装对了。
-
-| 你平时怎么启动游戏 | `BepInEx` 放哪儿 |
+| 按键 | 动作 |
 | --- | --- |
-| 直接从 Steam 启动，手动装的模组 | 右键游戏 → 管理 → 浏览本地文件。放到和 `Hollow Knight Silksong.exe` 同一级 |
-| 从 r2modman 启动 | 选中装有小骑士的配置，在 Settings → All → Browse profile folder 打开的目录里合并。装完从同一个配置启动 |
+| 地面连按三次 J | 前踏斩、回扫、起跳旋斩 |
+| 空中 J | 正反手交替挥刀，可左右移动 |
+| W＋J、空中 S＋J | 上劈、下劈。下劈命中可反弹的目标时弹起 |
+| 按住 J 蓄满后松开 | 大斩。冲刺途中松开则使出冲刺斩 |
+| 蓄满后按住 W，松开 J | 旋风斩。按住 W 上升，旋转期间再点两次 J 可延长至 1.25 秒 |
+| I | 架刀弹反。成功后自动转向敌人，用大斩反击 |
+| W＋I | 电锯斩，最多命中三次，期间可缓慢移动 |
+| S＋I | 下坠斩。地面使用时先起跳，空中使用时直接下刺，落地横扫 |
+| 地面 T | 后撤 |
 
-如果 F5 能用、F6 没反应，先找找 `BepInEx/plugins/SlyPlayer/SlyPlayer.dll`。中间多套了一层 `BepInEx` 或压缩包同名文件夹，就把 `SlyPlayer` 整个文件夹移到 `plugins` 下。压缩包里的说明、设置工具和分析脚本可以另放，单纯玩游戏不用装 Python。
+I 系招式每次消耗 33 蓝，装备法术扭曲者时消耗 24 蓝，命中不回蓝。只有平砍第三刀接下坠斩免去这次消耗。用 W＋I 起手再接 S＋I，两招分别扣蓝。
 
-## 剩下的按键
+## 问题反馈
 
-这里用 J 表示攻击，W、S 表示上、下。改过键的话按自己的来，I 用键盘上的字母 I。
+遇到出招或判定异常时，可以按 **F8** 标记当时的战斗记录。在 [Issues](https://github.com/questionssymbolmanyx/SlyPlayer/issues) 反馈时，请附上房间名、按键顺序和标记附近的日志片段。
 
-| 想做什么 | 怎么按 |
-| --- | --- |
-| 换角色 | F6 切斯莱，再按一次回小骑士。F5 回大黄蜂 |
-| 上劈、下劈 | W＋J 过顶扫。空中 S＋J 往脚下扫，打中会弹起来 |
-| 大斩、冲刺斩 | 常态下按住 J 蓄满，松开出大斩，冲刺途中松开出冲刺斩 |
-| 旋风斩 | 蓄满后按住 W 松开 J。继续按 W 能往上飞，转的时候再点两下 J 能延长到 1.25 秒 |
-| 弹反 | 快挨打时按 I。听到「叮」是架好了，接到招才会自动追过去反砍一刀 |
-| 电锯斩 | W＋I 连转三段，可以慢慢挪位置 |
-| 下砸 | S＋I，地面先跳再砸，空中直接往下。第二刀接这招会起跳，第三刀接这招免费 |
-| 后撤 | 站在地上按 T |
+记录默认保存在本机的 `%LOCALAPPDATA%\SilksongProfiles\SlyCombat`。按 F9 显示或隐藏面板，按 F10 开关记录。需要调整手感时，退出游戏后打开安装包里的「斯莱记录设置.pyw」。
 
-I 系招式默认一次用 33 蓝，戴法术扭曲者用 24 蓝，命中不回蓝。**W＋I 的电锯接下砸要花两份蓝，平砍第三刀接下砸一份都不用。** 两个动作看着很像，别按混了。
+[操作说明和伤害表](docs/guide.txt) · [神居招式对照](docs/mapping.txt) · [手感参数](docs/斯莱手感参数表.txt) · [实战记录与复盘](docs/debug.txt)
 
-## 哪一刀不对劲？
-
-遇到按了没出招、莫名其妙转了个身之类的情况，当场按一下 **F8**，游戏会在日志里留个标记。反馈时带上房间名、按键顺序和标记编号，就能顺着那几秒查到是哪一刀没接上。
-
-日志默认保存在本机的 `%LOCALAPPDATA%\SilksongProfiles\SlyCombat`。按 F9 看面板，F10 开关记录。想自己调手感，退出游戏后打开压缩包里的「斯莱记录设置.pyw」。
-
-[完整操作与伤害表](docs/guide.txt) · [神居招式对照](docs/mapping.txt) · [手感参数](docs/斯莱手感参数表.txt) · [实战记录与复盘](docs/debug.txt)
-
-感谢 [MCXGK3 的 KnightInSilkSong](https://github.com/MCXGK3/KnightInSilkSong)。斯莱的角色切换和不少基础动作都靠它。原作及角色归 Team Cherry 所有。
+感谢 MCXGK3 制作的 [KnightInSilkSong](https://github.com/MCXGK3/KnightInSilkSong)。原作及角色归 Team Cherry 所有。
 
 <details>
 <summary>自己编译模组</summary>
