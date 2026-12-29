@@ -1,0 +1,92 @@
+Sly Player 1.0.0　实战记录与复盘
+
+记录器默认在使用斯莱时开启。进存档后站稳，按 F6 切到斯莱，像平常一样战斗。遇到出不了招、误接下坠或疑似漏伤时按 F8。复盘时先看标记附近的按键，再看出招、开刀和实际扣血。
+
+记录只保存在本机。插件不上传数据，也不会根据日志自动调参。记录器的预测独立于战斗索敌和避险，关闭记录不影响出招。
+
+一　游戏内操作
+
+  F4　循环切换普通 NORMAL、详细 DETAIL、精简 LITE。切换时重新开始预测，重启游戏后回到普通档。
+  F8　写入 mark 并显示 MARK 编号。报告默认展开标记前后各 3 秒。正在记录时，刚按暂停也可以标记。
+  F9　显示或隐藏操作面板、敌情面板和位置图。隐藏面板不停止记录。
+  F10　开关本次游戏的实时记录。切换角色、切到其他应用或换房会结束当前片段。若开关仍打开，回到可操作的斯莱后会继续记录。暂停、打开背包或过场期间暂停采样。
+
+  普通档默认每 100 毫秒采集一次敌人和地形，最多跟踪 3 个敌人，优先当前目标。
+  详细档每 40 毫秒采集一次，至少有 6 个跟踪名额，适合检查高速换位和短暂接触。
+  精简档至少间隔 200 毫秒，只跟踪 1 个目标，省略敌方控制状态、视线和地形。性能吃紧时先试这一档。
+  间隔按游戏时间计，实际采样对齐物理步。三档都保留玩家的按键和物理步快照。
+
+二　查找和分析记录
+
+  在资源管理器地址栏输入 %LOCALAPPDATA%\SilksongProfiles\SlyCombat
+  文件名形如 sly-年月日-时分秒-毫秒-会话编号-00.csv，末尾两位是分卷号。保留同组分卷，避免遗漏前后事件。
+  后台线程通常每 90 毫秒刷新，按键等事件约每 20 毫秒合并刷新，标记和停止会请求立即刷新。记录中可读取文件，异常退出时最后一小段可能尚未写出。
+  每次启动最多写 12 卷，每卷上限 16 MiB。达到上限或写入失败时请看 F9 面板的 ERROR。需要留存时可将整组 CSV 复制到其他目录。
+
+  图形工具　退出游戏后运行「斯莱记录设置.pyw」。从「文件」菜单打开「日志文件夹」或「最近两局手感对比」。源码中的文件名是 settings.pyw。
+  命令行　分析使用 Python 3 标准库。进入分析脚本所在目录运行下列命令。源码中的脚本为 analysis/analyze.py，在仓库根目录运行时把命令中的「分析斯莱实战.py」替换成该路径。
+
+    python 分析斯莱实战.py --output 实战报告.md
+    python 分析斯莱实战.py --window 5 --output 标记复盘.md
+    python 分析斯莱实战.py --compare --output 两局对照.html
+    python 分析斯莱实战.py --all --output 全部会话.md
+
+  脚本默认查找本机日志，也可以在脚本名后指定目录或单个 CSV 路径。--window 设置标记前后各展开多少秒。--compare 只比较最近两局，不能与 --all 同用。报告另存为 Markdown 或 HTML，保留原始日志。
+
+三　读懂面板
+
+  LIVE 正在记录，WAIT 等待或暂停，OFF 已关闭，ERROR 记录异常。fps 是近期平均帧率，# 是标记数，drop 是写入队列漏记的条数。出现漏记时，缺失的后续事件不能直接算作失败。
+  Blade 表示当前刀刃判定，Off 表示判定关闭。Queue 表示连段预输入数量。Input to 记录一次输入到首次开刀或跳跃、冲刺、后撤回调的实际时间。预存、突进、命中停顿都会延长此数值。
+  Self 为斯莱位置，Target 为索敌对象，Near 为没有锁定时采样中最近的对象。Offset 用碰撞框中心计算相对距离，向右和向上为正。Box gap 是双方轴对齐外框的间隙。Clear 或 Wall 表示中心连线是否被地形遮挡。
+  位置图以斯莱为中心。绿色方块是自己，浅色方块是附近敌人，橙色方块是目标，蓝色十字是预测位置。短横线表示缺少数据。
+  Taken 是斯莱实际扣血，Dealt 是能归属于玩家的敌方扣血。来源不明的独立攻击可能缺失。
+
+四　时间预测
+
+  Blade in 估算还需多久开启攻击判定，Queued rise 估算已排队的第三刀还需多久起跳。Stage left 只计算当前阶段。追击、贴墙、等待落地和中途取消都可能使倒计时留空或失效。
+  +200 ms 按连续两次观测的速度外推敌人坐标，默认向前看 200 毫秒。Near ~ 按相对速度估算进入指定中心距的时间，已在范围内显示 0。Min dist 估算预测窗口内最小中心距离及其时刻。
+  Next ~ 在同一敌人的同一状态完整出现至少 3 次后，用最近最多 5 次的时长中位数估算剩余时间。首次扫描可能只看到半个动作，因此不计入完整状态。
+  预测无法预知突然转向、瞬移或障碍物反弹。用 forecast_check、state_check、blade_check 核对后续观测。预测的中心距离不能直接换算为刀刃是否命中。
+
+五　按编号读 CSV
+
+  session 和 feel_config 记录本局启用的选项。event 为事件类型，action 为动作或输入，id 用于在同一记录片段中关联事件，reason 为处理结果。extra 中的附加字段以竖线分隔。请同时核对场景 scene、阶段 phase 与时间，避免跨片段串号。
+  ms 是从启动算起的实际毫秒，play_ms 是游戏内毫秒，fixed_ms 是物理时钟毫秒。frame 和 step 区分画面帧与物理步。dt_ms 是未缩放帧耗时，scale 是时间倍率。命中停顿时实际时间可以推进，动作时钟可能近乎不动。
+  held、axis_x、axis_y、face 分别记录按住的键、横纵输入及朝向。x、y、vx、vy 是角色的位置与速度。target_dx、target_dy 是招式自身的索敌结果。enemy 来自独立扫描，范围受 SearchRadius 和跟踪数限制。
+  skill、stage、stage_ms、blade 表示招式、动作阶段、阶段耗时和刀刃开关。queued 是连段排队数，kis_queue、queue_steps 反映小骑士的原生缓冲。attack_cd、dash_cd、attack_age 以毫秒计。
+  常用查找顺序为 press → route → accept → begin → blade → damage_out。release 表示松键，lost 或 cancel 表示输入丢失或动作中断。并非每次按下都走完整条路径，蓄力剑技还要看 charge。
+
+六　典型问题
+
+  J 没有出刀
+    从 mark 前后的 press 找到按键编号，核对 route、charge 和 accept。长按时出现 fired 可能表示发动剑技。成功反击期间查 parry_j。cross 表示按下不早于收刀前 110 毫秒且收刀时仍按住，resume 表示恢复后交还普通点按与蓄力判断。outside、timeout、cancel 分别表示不在窗口、等待恢复超时或中断。
+
+  第二刀或第三刀接 S＋I
+    第二刀查 directional_i 的 plunge_second、route 的 queued 和 accept 的 SecondPlunge。第三刀查 air_plunge 的 Third 和 queued。scale 小于 0.01 表示按键时有停顿。preserved 是保留原指令，不重复计数。解冻后看同编号 accept 的 AirPlunge 和 begin 的 Plunge。drop_cancel 表示中断。
+    air_plunge 还用 Rage、Flight、Cyclone、Air 区分电锯、飞行、旋风斩和普通空中下坠。第四刀落地时可核对 fourth_timing。后摇期间新按方向＋I 若被拒绝，route 会显示 recovery。
+
+  蓝量变化
+    i_soul 的 spent 表示扣费，insufficient 表示主槽不足，free 表示平砍第三刀转第四刀免费。cost、before、after 是本次费用和主槽前后蓝量。免费转招会记录 ChainPlunge、cost=0 且 before 等于 after。仅预存后被打断不会产生这条免费记录。
+    Parry、Repeat、Saw 分别是架刀、续反、主动电锯。Plunge、SecondPlunge、ChainPlunge 对应直接下坠、第二刀接下坠和旋转或飞行转下坠。其他电锯转下坠仍按法术费用结算。
+
+  收刀接弹反
+    guard_lead 是刀刃关闭前的单按 I，guard_settle 是进入收势后最初 60 毫秒内按的 I。两者共享一个预存位置，以最后一次编号核对 accept 的 Parry 和 parry_i 的 open。第一次架势约 373 毫秒，catch 表示实际挡下。parry_contact 的 gap 是来袭与受击框的距离。
+    连续弹反查 parry_buffer 与 parry_chain。armed 或 hold 代表已预存或按住，repeat 才表示触发续反。成功反击收刀后有 180 毫秒保护，最早 60 毫秒后可续反。shield 只表示保护生效。parry_fx 可核对起手和成功碰撞的音效，parry_chase 记录追击。
+
+  狂暴电锯与三段命中
+    rage_aim 检查锁定和丢失，rage_brake 检查开始刹车的原因与 windupMs。rage_wall、rage_course、rage_leave 可对照贴附、转向和离面。rage_guard 记录避险。W＋I 被主动电锯冷却拦住时看 saw_cooldown 和 feel_gate 中的 sawCooldownMs。
+    rage_edge 的 gap 是锯片中心到目标碰撞体最近点的距离，reach 是实际半径，margin 等于 reach 减 gap。负值表示开刀瞬间还够不到，正值只表示范围重叠。狂暴电锯看 rage_pulse，平砍第三刀看 third_pulse，逐段对照 damage_out。
+
+  剑技命中和实际扣血
+    大斩与冲刺斩看 art_beat。uid 是扣血目标，beat 是段数，loss 是实扣值，soul 是命中前后主槽和储备蓝量的合计变化。outside 表示复查时已离开或目标失效，closed 表示收刀或中断，no_loss 表示没有扣血。
+    统计输出只加总 damage_out，避免与各段明细重复。damage_in 记录玩家实际扣血，包含蓝血。quick_recovery 中的 blocked 说明阻止了接触，不能按次数推算免伤。hurt 的 dead 与 hazardDeath 可辅助区分死亡和危险地形回位。
+
+  帧率与快速地图
+    perf 汇总帧耗时，frame_spike 标记 50 毫秒及以上的长帧。要比较记录开销，可在同一场景、相似敌人数下对照普通与精简档，并查看 drop 和 overflow。
+    quick_map 记录 Tab 查图。open、close、inventory 分别表示打开、收图和请求完整地图。no_map 表示未取得地图，blocked 或 movement 表示状态限制，animation_timeout 表示等待收图动作超时。
+
+七　调整记录选项
+
+  退出游戏后打开设置工具，保存后下次启动生效。现有配置会另存为 .bak。也可编辑 BepInEx\config\local.silksong.slyplayer.cfg。
+  [Diagnostics] 的 RecordCombat 控制默认记录，FeelTrace 控制扩展手感数据，MarkKey、PanelKey、RecordKey 可改标记、面板和记录键。
+  [Encounter] 的 DetailKey 用于切换采样档位。TrackEnemies、RecordDamage、PredictMotion、PredictBlade、CheckForecasts 分别控制跟踪、伤害、移动预测、开刀预测及后续复核。其余选项、范围和预设见「斯莱手感参数表.txt」。

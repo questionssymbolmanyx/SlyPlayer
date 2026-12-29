@@ -1,0 +1,974 @@
+{
+ "UpCut": {
+  "name": "UpSlash",
+  "index": 8,
+  "fps": 20,
+  "ticks": 15
+ },
+ "DownCut": {
+  "name": "DownSlash",
+  "index": 9,
+  "fps": 20,
+  "ticks": 15
+ },
+ "Pogo": {
+  "name": "DownSlash",
+  "index": 9,
+  "fps": 20,
+  "ticks": 15
+ },
+ "AirCut": {
+  "name": "Slash",
+  "index": 5,
+  "fps": 20,
+  "ticks": 15
+ },
+ "AirReturn": {
+  "name": "SlashAlt",
+  "index": 3,
+  "fps": 20,
+  "ticks": 15
+ },
+ "WallSlide": {
+  "name": "Wall Slide",
+  "index": 83,
+  "fps": 12,
+  "ticks": 4
+ },
+ "WallCut": {
+  "name": "Wall Slash",
+  "index": 124,
+  "fps": 20,
+  "ticks": 7
+ },
+ "WallKick": {
+  "name": "Walljump",
+  "index": 132,
+  "fps": 24,
+  "ticks": 9
+ },
+ "DoubleJump": {
+  "name": "Double Jump",
+  "index": 97,
+  "fps": 16,
+  "ticks": 8
+ },
+ "DashDown": {
+  "name": "Dash Down",
+  "index": 79,
+  "fps": 20,
+  "ticks": 5
+ },
+ "DashLand": {
+  "name": "Dash Down Land",
+  "index": 80,
+  "fps": 20,
+  "ticks": 4
+ },
+ "HeavyLand": {
+  "name": "HardLand",
+  "index": 11,
+  "fps": 12.5,
+  "ticks": 10
+ },
+ "ShadeDown": {
+  "name": "Shadow Dash Down",
+  "index": 122,
+  "fps": 25,
+  "ticks": 11
+ },
+ "ShadeDash": {
+  "name": "Shadow Dash",
+  "index": 120,
+  "fps": 25,
+  "ticks": 11
+ },
+ "ShadeDrill": {
+  "name": "Shadow Dash Down Sharp",
+  "index": 171,
+  "fps": 25,
+  "ticks": 11
+ },
+ "Superdash": {
+  "name": "SD Dash",
+  "index": 85,
+  "fps": 20,
+  "ticks": 4
+ },
+ "ShadeSharp": {
+  "name": "Shadow Dash Sharp",
+  "index": 170,
+  "fps": 25,
+  "ticks": 11
+ },
+ "Skid": {
+  "name": "Dash To Idle",
+  "index": 78,
+  "fps": 20,
+  "ticks": 4
+ },
+ "AirBrake": {
+  "name": "SD Air Brake",
+  "index": 95,
+  "fps": 15,
+  "ticks": 8
+ },
+ "WallBrake": {
+  "name": "SD Hit Wall",
+  "index": 90,
+  "fps": 30,
+  "ticks": 1
+ },
+ "CrystalLoad": {
+  "name": "SD Charge Ground",
+  "index": 84,
+  "fps": 20,
+  "ticks": 8
+ },
+ "CrystalWall": {
+  "name": "SD Wall Charge",
+  "index": 96,
+  "fps": 20,
+  "ticks": 9
+ },
+ "Focus": {
+  "name": "Focus",
+  "index": 49,
+  "fps": 12,
+  "ticks": 7
+ },
+ "Heal": {
+  "name": "Focus Get",
+  "index": 50,
+  "fps": 12,
+  "ticks": 11
+ },
+ "FocusEnd": {
+  "name": "Focus End",
+  "index": 51,
+  "fps": 12,
+  "ticks": 3
+ },
+ "CastPrep": {
+  "name": "Fireball Antic",
+  "index": 70,
+  "fps": 30,
+  "ticks": 3
+ },
+ "Fireball": {
+  "name": "Fireball1 Cast",
+  "index": 69,
+  "fps": 20,
+  "ticks": 6
+ },
+ "ShadeSoul": {
+  "name": "Fireball2 Cast",
+  "index": 100,
+  "fps": 20,
+  "ticks": 6
+ },
+ "WailPrep": {
+  "name": "Scream Start",
+  "index": 115,
+  "fps": 20,
+  "ticks": 2
+ },
+ "Wail": {
+  "name": "Scream",
+  "index": 112,
+  "fps": 20,
+  "ticks": 7
+ },
+ "Abyss": {
+  "name": "Scream 2",
+  "index": 116,
+  "fps": 20,
+  "ticks": 7
+ },
+ "WailEnd": {
+  "name": "Scream End",
+  "index": 114,
+  "fps": 20,
+  "ticks": 1
+ },
+ "QuakePrep": {
+  "name": "Quake Antic",
+  "index": 91,
+  "fps": 20,
+  "ticks": 5
+ },
+ "QuakeFall": {
+  "name": "Quake Fall",
+  "index": 92,
+  "fps": 20,
+  "ticks": 3
+ },
+ "QuakeDark": {
+  "name": "Quake Fall 2",
+  "index": 110,
+  "fps": 20,
+  "ticks": 3
+ },
+ "QuakeLand": {
+  "name": "Quake Land",
+  "index": 93,
+  "fps": 12,
+  "ticks": 9
+ },
+ "DreamCharge": {
+  "name": "DN Charge",
+  "index": 21,
+  "fps": 12,
+  "ticks": 7
+ },
+ "DreamCut": {
+  "name": "DN Slash",
+  "index": 147,
+  "fps": 18,
+  "ticks": 10
+ },
+ "DreamCancel": {
+  "name": "DN Cancel",
+  "index": 26,
+  "fps": 18,
+  "ticks": 3
+ },
+ "DreamGate": {
+  "name": "DG Set Charge",
+  "index": 125,
+  "fps": 12,
+  "ticks": 8
+ },
+ "Walk": {
+  "name": "Walk",
+  "index": 55,
+  "fps": 10,
+  "ticks": 7
+ },
+ "Sprint": {
+  "name": "Sprint",
+  "index": 211,
+  "fps": 12,
+  "ticks": 10
+ },
+ "RunStop": {
+  "name": "Run To Idle",
+  "index": 48,
+  "fps": 24,
+  "ticks": 6
+ },
+ "LookUp": {
+  "name": "LookUp",
+  "index": 13,
+  "fps": 12,
+  "ticks": 6
+ },
+ "LookDown": {
+  "name": "LookDown",
+  "index": 12,
+  "fps": 12,
+  "ticks": 6
+ },
+ "LookEndUp": {
+  "name": "LookUpEnd",
+  "index": 64,
+  "fps": 20,
+  "ticks": 3
+ },
+ "LookEndDown": {
+  "name": "LookDownEnd",
+  "index": 66,
+  "fps": 20,
+  "ticks": 2
+ },
+ "MapIdle": {
+  "name": "Map Idle",
+  "index": 58,
+  "fps": 12,
+  "ticks": 7
+ },
+ "MapOpen": {
+  "name": "Map Open",
+  "index": 101,
+  "fps": 12,
+  "ticks": 3
+ },
+ "MapAway": {
+  "name": "Map Away",
+  "index": 59,
+  "fps": 12,
+  "ticks": 2
+ },
+ "MapWalk": {
+  "name": "Map Walk",
+  "index": 94,
+  "fps": 10,
+  "ticks": 8
+ },
+ "Sit": {
+  "name": "Sit Idle",
+  "index": 193,
+  "fps": 30,
+  "ticks": 1
+ },
+ "SitDown": {
+  "name": "Sit",
+  "index": 38,
+  "fps": 10,
+  "ticks": 3
+ },
+ "StandUp": {
+  "name": "Get Off",
+  "index": 42,
+  "fps": 12,
+  "ticks": 5
+ },
+ "BenchMap": {
+  "name": "Map Update",
+  "index": 185,
+  "fps": 12,
+  "ticks": 16
+ },
+ "Swim": {
+  "name": "Surface Swim",
+  "index": 128,
+  "fps": 12,
+  "ticks": 5
+ },
+ "Float": {
+  "name": "Surface Idle",
+  "index": 129,
+  "fps": 12,
+  "ticks": 7
+ },
+ "Splash": {
+  "name": "Surface In",
+  "index": 130,
+  "fps": 12,
+  "ticks": 7
+ },
+ "LanternIdle": {
+  "name": "Lantern Idle",
+  "index": 22,
+  "fps": 12,
+  "ticks": 12
+ },
+ "LanternRun": {
+  "name": "Lantern Run",
+  "index": 82,
+  "fps": 12,
+  "ticks": 8
+ },
+ "HurtIdle": {
+  "name": "Idle Hurt",
+  "index": 65,
+  "fps": 12,
+  "ticks": 12
+ },
+ "RoarLock": {
+  "name": "Roar Lock",
+  "index": 37,
+  "fps": 12,
+  "ticks": 6
+ },
+ "Recover": {
+  "name": "Hazard Respawn",
+  "index": 54,
+  "fps": 16,
+  "ticks": 20,
+  "actor": "大黄蜂与小骑士"
+ },
+ "Prone": {
+  "name": "ToProne",
+  "index": 135,
+  "fps": 12,
+  "ticks": 5,
+  "actor": "大黄蜂与小骑士"
+ },
+ "Rise": {
+  "name": "Prostrate Rise",
+  "index": 45,
+  "fps": 12,
+  "ticks": 21,
+  "actor": "大黄蜂与小骑士"
+ },
+ "Enter": {
+  "name": "Enter",
+  "index": 36,
+  "fps": 12,
+  "ticks": 10
+ },
+ "Exit": {
+  "name": "Exit",
+  "index": 201,
+  "fps": 12,
+  "ticks": 8
+ },
+ "Collect": {
+  "name": "Collect Magical 2",
+  "index": 28,
+  "fps": 12,
+  "ticks": 11
+ },
+ "Inspect": {
+  "name": "Collect Normal 1",
+  "index": 30,
+  "fps": 12,
+  "ticks": 8
+ },
+ "Challenge": {
+  "name": "Challenge Start",
+  "index": 137,
+  "fps": 12,
+  "ticks": 12
+ },
+ "SpinStart": {
+  "name": "NA Cyclone Start",
+  "index": 109,
+  "fps": 30,
+  "ticks": 3
+ },
+ "SpinEnd": {
+  "name": "NA Cyclone End",
+  "index": 108,
+  "fps": 30,
+  "ticks": 3
+ },
+ "Crawl": {
+  "name": "Slug Walk",
+  "index": 176,
+  "fps": 12,
+  "ticks": 6
+ },
+ "Curl": {
+  "name": "Slug Idle",
+  "index": 151,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CurlStart": {
+  "name": "Slug Down",
+  "index": 173,
+  "fps": 12,
+  "ticks": 9
+ },
+ "CurlEnd": {
+  "name": "Slug Up",
+  "index": 174,
+  "fps": 17.39130401611328,
+  "ticks": 4
+ },
+ "Doze": {
+  "name": "Sit Fall Asleep",
+  "index": 57,
+  "fps": 12,
+  "ticks": 2
+ },
+ "Rouse": {
+  "name": "Wake",
+  "index": 41,
+  "fps": 12,
+  "ticks": 14
+ },
+ "BenchOpen": {
+  "name": "Sit Map Open",
+  "index": 75,
+  "fps": 12,
+  "ticks": 4
+ },
+ "BenchAway": {
+  "name": "Sit Map Close",
+  "index": 77,
+  "fps": 12,
+  "ticks": 5
+ },
+ "Breeze": {
+  "name": "Idle Wind",
+  "index": 35,
+  "fps": 12,
+  "ticks": 5
+ },
+ "FocusPulse": {
+  "name": "Focus Get Once",
+  "index": 53,
+  "fps": 21.7391300201416,
+  "ticks": 5
+ },
+ "Thorn": {
+  "name": "Thorn Attack",
+  "index": 144,
+  "fps": 20,
+  "ticks": 6
+ },
+ "DreamReady": {
+  "name": "DN Slash Antic",
+  "index": 146,
+  "fps": 12,
+  "ticks": 5
+ },
+ "DreamLift": {
+  "name": "Dreamer Lift",
+  "index": 165,
+  "fps": 12,
+  "ticks": 6
+ },
+ "GateOut": {
+  "name": "DG Warp",
+  "index": 206,
+  "fps": 15,
+  "ticks": 5
+ },
+ "GateIn": {
+  "name": "DG Warp In",
+  "index": 208,
+  "fps": 15,
+  "ticks": 6
+ },
+ "HazardSpike": {
+  "name": "Spike Death",
+  "index": 24,
+  "fps": 15,
+  "ticks": 8
+ },
+ "HazardAcid": {
+  "name": "Acid Death",
+  "index": 23,
+  "fps": 12,
+  "ticks": 6
+ },
+ "DreamFade": {
+  "name": "Death Dream",
+  "index": 163,
+  "fps": 12,
+  "ticks": 8
+ },
+ "QuakeLandDark": {
+  "name": "Quake Land 2",
+  "index": 111,
+  "fps": 20,
+  "ticks": 14
+ },
+ "AbyssEnd": {
+  "name": "Scream End 2",
+  "index": 113,
+  "fps": 20,
+  "ticks": 1
+ },
+ "DreamStart": {
+  "name": "DN Start",
+  "index": 162,
+  "fps": 12,
+  "ticks": 4
+ },
+ "GateCharge": {
+  "name": "DG Warp Charge",
+  "index": 205,
+  "fps": 12,
+  "ticks": 9
+ },
+ "GateCancel": {
+  "name": "DG Warp Cancel",
+  "index": 207,
+  "fps": 12,
+  "ticks": 3
+ },
+ "GateSetEnd": {
+  "name": "DG Set End",
+  "index": 131,
+  "fps": 12,
+  "ticks": 2
+ },
+ "DreamLand": {
+  "name": "Dreamer Land",
+  "index": 164,
+  "fps": 12,
+  "ticks": 4
+ },
+ "SpikePrep": {
+  "name": "Spike Death Antic",
+  "index": 213,
+  "fps": 15,
+  "ticks": 1
+ },
+ "MapTurn": {
+  "name": "Map Turn",
+  "index": 200,
+  "fps": 18,
+  "ticks": 2
+ },
+ "MapUpdate": {
+  "name": "Map Update",
+  "index": 185,
+  "fps": 12,
+  "ticks": 16
+ },
+ "SitLean": {
+  "name": "Sit Lean",
+  "index": 39,
+  "fps": 12,
+  "ticks": 3
+ },
+ "WaterIdle": {
+  "name": "Surface InToIdle",
+  "index": 209,
+  "fps": 12,
+  "ticks": 13
+ },
+ "WaterSwim": {
+  "name": "Surface InToSwim",
+  "index": 210,
+  "fps": 12,
+  "ticks": 9
+ },
+ "WakeSeated": {
+  "name": "Wake To Sit",
+  "index": 76,
+  "fps": 12,
+  "ticks": 9
+ },
+ "FullyProne": {
+  "name": "Prostrate",
+  "index": 44,
+  "fps": 30,
+  "ticks": 1,
+  "actor": "大黄蜂与小骑士"
+ },
+ "GroundWake": {
+  "name": "Wake Up Ground",
+  "index": 52,
+  "fps": 18.000003814697266,
+  "ticks": 46,
+  "actor": "大黄蜂与小骑士"
+ },
+ "RegainFeet": {
+  "name": "GetUpToIdle",
+  "index": 136,
+  "fps": 12,
+  "ticks": 14,
+  "actor": "大黄蜂与小骑士"
+ },
+ "TurnAway": {
+  "name": "TurnToBG",
+  "index": 104,
+  "fps": 12,
+  "ticks": 3
+ },
+ "TurnBack": {
+  "name": "TurnFromBG",
+  "index": 199,
+  "fps": 12,
+  "ticks": 2
+ },
+ "ExitStand": {
+  "name": "Exit Door To Idle",
+  "index": 202,
+  "fps": 12,
+  "ticks": 7
+ },
+ "TakeLight": {
+  "name": "Collect Normal 2",
+  "index": 31,
+  "fps": 12,
+  "ticks": 4
+ },
+ "TakeEnd": {
+  "name": "Collect Normal 3",
+  "index": 32,
+  "fps": 12,
+  "ticks": 5
+ },
+ "PrepareGift": {
+  "name": "Collect Magical 1",
+  "index": 27,
+  "fps": 12,
+  "ticks": 6
+ },
+ "GiftRoll": {
+  "name": "Collect Magical 3",
+  "index": 29,
+  "fps": 12,
+  "ticks": 9
+ },
+ "GiftDrop": {
+  "name": "Collect Magical Fall",
+  "index": 62,
+  "fps": 12,
+  "ticks": 5
+ },
+ "GiftLand": {
+  "name": "Collect Magical Land",
+  "index": 63,
+  "fps": 12,
+  "ticks": 2
+ },
+ "ChallengeEnd": {
+  "name": "Challenge End",
+  "index": 139,
+  "fps": 12,
+  "ticks": 2
+ },
+ "CurlTurn": {
+  "name": "Slug Turn",
+  "index": 156,
+  "fps": 12,
+  "ticks": 9
+ },
+ "CurlBurst": {
+  "name": "Slug Burst",
+  "index": 172,
+  "fps": 12,
+  "ticks": 8
+ },
+ "TakeStand": {
+  "name": "Collect StandToIdle",
+  "index": 198,
+  "fps": 12,
+  "ticks": 12
+ },
+ "TakeHeart": {
+  "name": "Collect Heart Piece",
+  "index": 67,
+  "fps": 12,
+  "ticks": 9
+ },
+ "CrystalEnd": {
+  "name": "SD Charge Ground End",
+  "index": 87,
+  "fps": 12,
+  "ticks": 4
+ },
+ "CrashLand": {
+  "name": "Super Hard Land",
+  "index": 203,
+  "fps": 12,
+  "ticks": 4
+ },
+ "CrystalBreak": {
+  "name": "SD Break",
+  "index": 117,
+  "fps": 25,
+  "ticks": 5
+ },
+ "LearnScream": {
+  "name": "Scream 2 Get",
+  "index": 73,
+  "fps": 12,
+  "ticks": 11
+ },
+ "LearnShadow": {
+  "name": "Collect Shadow",
+  "index": 148,
+  "fps": 12,
+  "ticks": 9
+ },
+ "WakeBench": {
+  "name": "Respawn Wake",
+  "index": 56,
+  "fps": 12,
+  "ticks": 14
+ },
+ "SleepBench": {
+  "name": "Sitting Asleep",
+  "index": 43,
+  "fps": 30,
+  "ticks": 1
+ },
+ "PickHeartEnd": {
+  "name": "Collect Heart Piece End",
+  "index": 68,
+  "fps": 16,
+  "ticks": 3
+ },
+ "RaiseHead": {
+  "name": "LookUpToIdle",
+  "index": 134,
+  "fps": 12,
+  "ticks": 10
+ },
+ "LowerHead": {
+  "name": "LookDownToIdle",
+  "index": 204,
+  "fps": 12,
+  "ticks": 10
+ },
+ "WatchKing": {
+  "name": "Look At King",
+  "index": 212,
+  "fps": 12,
+  "ticks": 2
+ },
+ "GiftRecover": {
+  "name": "Collect Magical 3b",
+  "index": 138,
+  "fps": 12,
+  "ticks": 6
+ },
+ "ReachCrystal": {
+  "name": "Collect SD 1",
+  "index": 140,
+  "fps": 12,
+  "ticks": 4
+ },
+ "DrawCrystal": {
+  "name": "Collect SD 2",
+  "index": 141,
+  "fps": 12,
+  "ticks": 7
+ },
+ "AirCrystal": {
+  "name": "Collect SD 3",
+  "index": 142,
+  "fps": 30,
+  "ticks": 1
+ },
+ "CrystalSettle": {
+  "name": "Collect SD 4",
+  "index": 143,
+  "fps": 12,
+  "ticks": 25
+ },
+ "LeaveCrystal": {
+  "name": "Collect SD 1 Back",
+  "index": 197,
+  "fps": 12,
+  "ticks": 3
+ },
+ "WingLand": {
+  "name": "DJ Get Land",
+  "index": 168,
+  "fps": 12,
+  "ticks": 7
+ },
+ "LearnAcid": {
+  "name": "Collect Acid",
+  "index": 169,
+  "fps": 12,
+  "ticks": 17
+ },
+ "CurlSpore": {
+  "name": "Slug Idle S",
+  "index": 177,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CrawlSpore": {
+  "name": "Slug Walk S",
+  "index": 191,
+  "fps": 12,
+  "ticks": 6
+ },
+ "CurlTurnSpore": {
+  "name": "Slug Turn S",
+  "index": 182,
+  "fps": 12,
+  "ticks": 9
+ },
+ "CurlBurstSpore": {
+  "name": "Slug Burst S",
+  "index": 187,
+  "fps": 12,
+  "ticks": 8
+ },
+ "CurlShell": {
+  "name": "Slug Idle B",
+  "index": 178,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CrawlShell": {
+  "name": "Slug Walk B",
+  "index": 189,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CurlTurnShell": {
+  "name": "Slug Turn B",
+  "index": 180,
+  "fps": 12,
+  "ticks": 8
+ },
+ "CurlBurstShell": {
+  "name": "Slug Burst B",
+  "index": 186,
+  "fps": 12,
+  "ticks": 8
+ },
+ "CurlBoth": {
+  "name": "Slug Idle BS",
+  "index": 179,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CrawlBoth": {
+  "name": "Slug Walk BS",
+  "index": 194,
+  "fps": 12,
+  "ticks": 5
+ },
+ "CurlTurnBoth": {
+  "name": "Slug Turn BS",
+  "index": 184,
+  "fps": 12,
+  "ticks": 8
+ },
+ "CurlBurstBoth": {
+  "name": "Slug Burst BS",
+  "index": 188,
+  "fps": 12,
+  "ticks": 8
+ },
+ "Taunt": {
+  "name": "Taunt",
+  "actor": "大黄蜂",
+  "fps": 24,
+  "ticks": 23
+ },
+ "TauntReturn": {
+  "name": "Taunt End to Idle",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 4
+ },
+ "TauntBack": {
+  "name": "Taunt Back",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 11
+ },
+ "TauntUp": {
+  "name": "Taunt Back Up",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 5
+ },
+ "TauntStraight": {
+  "name": "Taunt Straight Back",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 9
+ },
+ "TauntQuiet": {
+  "name": "Taunt Straight Back Q",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 7
+ },
+ "BackReturn": {
+  "name": "Taunt Back End",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 4
+ },
+ "ChallengeStrong": {
+  "name": "Challenge Strong",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 10
+ },
+ "StrongReturn": {
+  "name": "ChallengeStrongToIdle",
+  "actor": "大黄蜂",
+  "fps": 12,
+  "ticks": 4
+ }
+}

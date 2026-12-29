@@ -1,0 +1,207 @@
+Idle
+Dash
+Airborne
+SlashAlt
+Run
+Slash
+SlashEffect
+SlashEffectAlt
+UpSlash
+DownSlash
+Land
+HardLand
+LookDown
+LookUp
+UpSlashEffect
+DownSlashEffect
+Death
+SD Crys Grow
+Death Head Normal
+Death Head Cracked
+Recoil
+DN Charge
+Lantern Idle
+Acid Death
+Spike Death
+Hit Crack Appear
+DN Cancel
+Collect Magical 1
+Collect Magical 2
+Collect Magical 3
+Collect Normal 1
+Collect Normal 2
+Collect Normal 3
+NA Charge
+Idle Wind
+Enter
+Roar Lock
+Sit
+Sit Lean
+Wake
+Get Off
+Sitting Asleep
+Prostrate
+Prostrate Rise
+Stun
+Turn
+Run To Idle
+Focus
+Focus Get
+Focus End
+Wake Up Ground
+Focus Get Once
+Hazard Respawn
+Walk
+Respawn Wake
+Sit Fall Asleep
+Map Idle
+Map Away
+Fall
+TurnToIdle
+Collect Magical Fall
+Collect Magical Land
+LookUpEnd
+Idle Hurt
+LookDownEnd
+Collect Heart Piece
+Collect Heart Piece End
+Fireball1 Cast
+Fireball Antic
+SD Crys Idle
+Scream 2 Get
+Sit Map Open
+Wake To Sit
+Sit Map Close
+Dash To Idle
+Dash Down
+Dash Down Land
+Dash Effect
+Lantern Run
+Wall Slide
+SD Charge Ground
+SD Dash
+SD Fx Charge
+SD Charge Ground End
+SD Fx Bling
+SD Fx Burst
+SD Hit Wall
+Quake Antic
+Quake Fall
+Quake Land
+Map Walk
+SD Air Brake
+SD Wall Charge
+Double Jump
+Double Jump Wings 2
+Fireball2 Cast
+Map Open
+NA Big Slash
+NA Big Slash Effect
+TurnToBG
+NA Charged Effect
+NA Cyclone
+NA Cyclone End
+NA Cyclone Start
+Quake Fall 2
+Quake Land 2
+Scream
+Scream End 2
+Scream End
+Scream Start
+Scream 2
+SD Break
+SD Trail
+SD Trail End
+Shadow Dash
+Shadow Dash Burst
+Shadow Dash Down
+Shadow Recharge
+Wall Slash
+DG Set Charge
+Cyclone Effect
+Cyclone Effect End
+Surface Swim
+Surface Idle
+Surface In
+DG Set End
+Walljump
+Walljump Puff
+LookUpToIdle
+ToProne
+GetUpToIdle
+Challenge Start
+Collect Magical 3b
+Challenge End
+Collect SD 1
+Collect SD 2
+Collect SD 3
+Collect SD 4
+Thorn Attack
+DN Slash Antic
+DN Slash
+Collect Shadow
+NA Dash Slash
+NA Dash Slash Effect
+Slug Idle
+UpSlashEffect M
+DownSlashEffect M
+SlashEffect M
+Slug Walk Quick
+Slug Turn
+SlashEffectAlt M
+SlashEffect F
+SlashEffectAlt F
+UpSlashEffect F
+DownSlashEffect F
+DN Start
+Death Dream
+Dreamer Land
+Dreamer Lift
+SD Crys Flash
+SD Crys Shrink
+DJ Get Land
+Collect Acid
+Shadow Dash Sharp
+Shadow Dash Down Sharp
+Slug Burst
+Slug Down
+Slug Up
+Slug Turn Quick
+Slug Walk
+Slug Idle S
+Slug Idle B
+Slug Idle BS
+Slug Turn B
+Slug Turn B Quick
+Slug Turn S
+Slug Turn S Quick
+Slug Turn BS
+Map Update
+Slug Burst B
+Slug Burst S
+Slug Burst BS
+Slug Walk B
+Slug Walk B Quick
+Slug Walk S
+Slug Walk S Quick
+Sit Idle
+Slug Walk BS
+Slug Walk BS Quick
+Slug Turn BS Quick
+Collect SD 1 Back
+Collect StandToIdle
+TurnFromBG
+Map Turn
+Exit
+Exit Door To Idle
+Super Hard Land
+LookDownToIdle
+DG Warp Charge
+DG Warp
+DG Warp Cancel
+DG Warp In
+Surface InToIdle
+Surface InToSwim
+Sprint
+Look At King
+Spike Death Antic
